@@ -1,0 +1,16 @@
+2026-12-02 19:28:56 : ETL process started.
+2026-12-02 19:28:56 : Extraction phase started.
+2026-12-02 19:28:57 : Extraction phase completed. Extracted 10 banks.
+2026-12-02 19:28:57 : Transformation phase started.
+2026-12-02 19:28:58 : Transformation phase completed. Added GBP, EUR and INR market capitalization columns rounded to 2 decimals.
+2026-12-02 19:28:58 : Loading phase started: writing CSV file.
+2026-12-02 19:28:59 : CSV file saved: D:\Dinie_Project\etl-project-gdp\banks-market-cap\Largest_banks_data.csv
+2026-12-02 19:28:59 : Loading phase started: writing to SQLite database.
+2026-12-02 19:28:59 : Database table 'Largest_banks' saved in: D:\Dinie_Project\etl-project-gdp\banks-market-cap\Banks.db
+2026-12-02 19:28:59 : Query phase started: London office (MC_GBP_Billion).
+2026-12-02 19:28:59 : London office (MC_GBP_Billion) query returned 10 rows.
+2026-12-02 19:28:59 : Query phase started: Berlin office (MC_EUR_Billion).
+2026-12-02 19:28:59 : Berlin office (MC_EUR_Billion) query returned 10 rows.
+2026-12-02 19:28:59 : Query phase started: New Delhi office (MC_INR_Billion).
+2026-12-02 19:28:59 : New Delhi office (MC_INR_Billion) query returned 10 rows.
+2026-12-02 19:28:59 : ETL process completed successfully. 10 banks processed.
