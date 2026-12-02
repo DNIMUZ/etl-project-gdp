@@ -1,0 +1,24 @@
+2026-12-02 19:06:18 : ETL process started.
+2026-12-02 19:06:18 : Extraction phase started.
+2026-12-02 19:06:22 : Extraction phase completed. Extracted 214 rows.
+2026-12-02 19:06:22 : Transformation phase started.
+2026-12-02 19:06:24 : Transformation phase completed. 191 countries retained, sorted by GDP with values rounded to 2 decimals.
+2026-12-02 19:06:24 : Loading phase started: writing JSON file.
+2026-12-02 19:06:24 : JSON file saved: D:\Dinie_Project\etl-project-gdp\Countries_by_GDP.json
+2026-12-02 19:06:24 : Loading phase started: writing to SQLite database.
+2026-12-02 19:06:24 : Database table 'Countries_by_GDP' saved in: D:\Dinie_Project\etl-project-gdp\World_Economies.db
+2026-12-02 19:06:24 : Query phase started: entries with GDP greater than 100 billion USD.
+2026-12-02 19:06:24 : Query returned 69 entries.
+2026-12-02 19:06:24 : ETL process completed successfully. 191 countries processed.
+2026-12-02 19:07:03 : ETL process started.
+2026-12-02 19:07:03 : Extraction phase started.
+2026-12-02 19:07:05 : Extraction phase completed. Extracted 214 rows.
+2026-12-02 19:07:05 : Transformation phase started.
+2026-12-02 19:07:05 : Transformation phase completed. 191 countries retained, sorted by GDP with values rounded to 2 decimals.
+2026-12-02 19:07:05 : Loading phase started: writing JSON file.
+2026-12-02 19:07:05 : JSON file saved: d:\Dinie_Project\etl-project-gdp\Countries_by_GDP.json
+2026-12-02 19:07:05 : Loading phase started: writing to SQLite database.
+2026-12-02 19:07:05 : Database table 'Countries_by_GDP' saved in: d:\Dinie_Project\etl-project-gdp\World_Economies.db
+2026-12-02 19:07:05 : Query phase started: entries with GDP greater than 100 billion USD.
+2026-12-02 19:07:05 : Query returned 69 entries.
+2026-12-02 19:07:05 : ETL process completed successfully. 191 countries processed.
